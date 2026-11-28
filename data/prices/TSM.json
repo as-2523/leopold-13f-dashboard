@@ -1,8 +1,8 @@
 {
   "ticker": "TSM",
-  "current_price": 353.455,
+  "current_price": 353.34,
   "prev_close": 342.34,
-  "day_change_pct": 3.25,
+  "day_change_pct": 3.21,
   "week_52_high": 487.47,
   "week_52_low": 275.08,
   "history": [
@@ -722,11 +722,11 @@
       "date": "2026-11-27",
       "open": 352.64,
       "high": 354.36,
-      "low": 344.5953,
-      "close": 353.455,
-      "volume": 6354502
+      "low": 344.6,
+      "close": 353.34,
+      "volume": 9487400
     }
   ],
-  "as_of": "2026-11-27T16:51:39.198959+00:00",
+  "as_of": "2026-11-28T15:42:48.390492+00:00",
   "stale": false
 }

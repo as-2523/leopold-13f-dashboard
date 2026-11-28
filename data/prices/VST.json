@@ -1,8 +1,8 @@
 {
   "ticker": "VST",
-  "current_price": 123.06,
+  "current_price": 122.65,
   "prev_close": 121.32,
-  "day_change_pct": 1.43,
+  "day_change_pct": 1.1,
   "week_52_high": 182.56,
   "week_52_low": 110.89,
   "history": [
@@ -723,10 +723,10 @@
       "open": 124.15,
       "high": 124.295,
       "low": 120.8,
-      "close": 123.06,
-      "volume": 874350
+      "close": 122.65,
+      "volume": 1657300
     }
   ],
-  "as_of": "2026-11-27T16:51:24.888533+00:00",
+  "as_of": "2026-11-28T15:42:35.369696+00:00",
   "stale": false
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "WYFI",
-  "current_price": 6.56,
+  "current_price": 6.58,
   "prev_close": 6.5,
-  "day_change_pct": 0.92,
+  "day_change_pct": 1.23,
   "week_52_high": 46.87,
   "week_52_low": 5.8,
   "history": [
@@ -723,10 +723,10 @@
       "open": 6.85,
       "high": 6.92,
       "low": 6.335,
-      "close": 6.56,
-      "volume": 447394
+      "close": 6.58,
+      "volume": 809500
     }
   ],
-  "as_of": "2026-11-27T16:51:42.223598+00:00",
+  "as_of": "2026-11-28T15:42:51.171438+00:00",
   "stale": false
 }
