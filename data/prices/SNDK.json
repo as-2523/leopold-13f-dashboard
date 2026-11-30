@@ -1,19 +1,11 @@
 {
   "ticker": "SNDK",
-  "current_price": 85.36,
-  "prev_close": 73.61,
-  "day_change_pct": 15.96,
+  "current_price": 89.755,
+  "prev_close": 85.36,
+  "day_change_pct": 5.15,
   "week_52_high": 294.29874,
   "week_52_low": 23.4625,
   "history": [
-    {
-      "date": "2026-07-23",
-      "open": 195.95,
-      "high": 212.0462,
-      "low": 194.8262,
-      "close": 201.2912,
-      "volume": 102055008
-    },
     {
       "date": "2026-07-24",
       "open": 193.8956,
@@ -695,14 +687,14 @@
       "volume": 0
     },
     {
-      "date": "2026-11-27",
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "volume": 97928204
+      "date": "2026-11-30",
+      "open": 90.8,
+      "high": 94.51,
+      "low": 87.17,
+      "close": 89.755,
+      "volume": 100948418
     }
   ],
-  "as_of": "2026-11-29T15:44:10.730374+00:00",
+  "as_of": "2026-11-30T19:33:08.822908+00:00",
   "stale": false
 }

@@ -37,7 +37,7 @@
     "hold": 2,
     "sell": 1,
     "strong_buy": 9,
-    "target_mean": 242.4278,
+    "target_mean": 242.25832,
     "target_high": 425.0,
     "target_low": 130.0,
     "recent_upgrades": [],
@@ -125,7 +125,7 @@
     "hold": 3,
     "sell": 1,
     "strong_buy": 4,
-    "target_mean": 244.95833,
+    "target_mean": 238.91667,
     "target_high": 375.0,
     "target_low": 85.0,
     "recent_upgrades": [],
@@ -180,9 +180,9 @@
     "hold": 11,
     "sell": 0,
     "strong_buy": 4,
-    "target_mean": 649.8857,
+    "target_mean": 646.82446,
     "target_high": 1250.0,
-    "target_low": 525.0,
+    "target_low": 500.0,
     "recent_upgrades": [],
     "recent_downgrades": []
   },
@@ -191,9 +191,9 @@
     "hold": 4,
     "sell": 1,
     "strong_buy": 6,
-    "target_mean": 2128.931,
-    "target_high": 2856.1245,
-    "target_low": 846.2481,
+    "target_mean": 2119.6567,
+    "target_high": 2843.6824,
+    "target_low": 842.5616,
     "recent_upgrades": [],
     "recent_downgrades": []
   },
@@ -202,7 +202,7 @@
     "hold": 32,
     "sell": 2,
     "strong_buy": 1,
-    "target_mean": 89.90698,
+    "target_mean": 89.2093,
     "target_high": 160.0,
     "target_low": 60.0,
     "recent_upgrades": [],
@@ -246,7 +246,7 @@
     "hold": 4,
     "sell": 0,
     "strong_buy": 9,
-    "target_mean": 1529.6888,
+    "target_mean": 1503.0222,
     "target_high": 3000.0,
     "target_low": 361.0,
     "recent_upgrades": [],
@@ -286,5 +286,5 @@
     "recent_downgrades": []
   },
   "_note": "Analyst ratings from Yahoo Finance. Not investment advice.",
-  "_as_of": "2026-11-29T15:44:16.247130+00:00"
+  "_as_of": "2026-11-30T19:33:14.977363+00:00"
 }
