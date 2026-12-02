@@ -1,5 +1,455 @@
 [
   {
+    "id": "n17f8437960",
+    "headline": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "NVDA"
+    ],
+    "ts": "2026-12-02T02:55:53+00:00",
+    "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss"
+  },
+  {
+    "id": "nb9a7bd6804",
+    "headline": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "NVDA"
+    ],
+    "ts": "2026-12-02T02:39:01+00:00",
+    "url": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/?.tsrc=rss"
+  },
+  {
+    "id": "n6d7307fbcd",
+    "headline": "Bloom Energy (BE) Is Suddenly Taking Wall Street by Storm. Here\u2019s What\u2019s Happening",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-02T02:20:32+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-suddenly-taking-wall-022032410.html?.tsrc=rss"
+  },
+  {
+    "id": "n3590376e72",
+    "headline": "Ives Backs Nvidia AI Trade Even If 20% of Data Centers Never Get Built",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "NVDA"
+    ],
+    "ts": "2026-12-02T01:57:00+00:00",
+    "url": "https://beincrypto.com/ives-bullish-nvidia-ai-trade-huang/?.tsrc=rss"
+  },
+  {
+    "id": "n89327961ac",
+    "headline": "U.S. stock futures steady after Wall St logs strong start to December",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "NVDA"
+    ],
+    "ts": "2026-12-02T01:40:28+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014028920.html?.tsrc=rss"
+  },
+  {
+    "id": "n9e2eaec099",
+    "headline": "BE Stock Hits Over 1-Month High On SpaceX Deal Buzz \u2014 Ross Gerber Calls Bloom \u2018Critical To The AI Buildout\u2019",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-02T01:14:22+00:00",
+    "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-hits-over-1-month-high-on-space-x-deal-buzz-ross-gerber-calls-bloom-critical-to-the-ai-buildout/cN5TbaPR9Y9?.tsrc=rss"
+  },
+  {
+    "id": "n3df8ac0cb6",
+    "headline": "Nvidia Extols Its Economic Value While CEO Testifies to Congress",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "NVDA"
+    ],
+    "ts": "2026-12-02T00:44:57+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-extols-economic-value-while-004457328.html?.tsrc=rss"
+  },
+  {
+    "id": "n034e7a85dd",
+    "headline": "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "AVGO"
+    ],
+    "ts": "2026-12-02T00:17:21+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-sees-21-7-billion-001721827.html?.tsrc=rss"
+  },
+  {
+    "id": "nff80e1d34a",
+    "headline": "AMD\u2019s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "AMD"
+    ],
+    "ts": "2026-12-02T00:16:47+00:00",
+    "url": "https://finance.yahoo.com/technology/ai/articles/amd-data-center-sales-nearly-001647927.html?.tsrc=rss"
+  },
+  {
+    "id": "n307ba40237",
+    "headline": "Intel Sees Data Center Chip Shortage Lasting Into 2027 Despite Capacity Push",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "INTC"
+    ],
+    "ts": "2026-12-02T00:14:06+00:00",
+    "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-data-center-chip-shortage-lasting-into-2027-despite-capacity-push-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  {
+    "id": "nf2223b7252",
+    "headline": "Morgan Stanley\u2019s Mike Wilson: \u201cThe Next Leg of the Bull Market Is Beginning.\u201d Broadcom, Not Nvidia, Leads It",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "AVGO"
+    ],
+    "ts": "2026-12-01T23:45:46+00:00",
+    "url": "https://www.tikr.com/blog/morgan-stanleys-mike-wilson-the-next-leg-of-the-bull-market-is-beginning-broadcom-not-nvidia-leads-it?ref=yahoofinance&tlnk=yf-261201-32358888&.tsrc=rss"
+  },
+  {
+    "id": "n71771366ac",
+    "headline": "What Core Scientific Holders Got Wrong Before The Slide",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "AMD"
+    ],
+    "ts": "2026-12-01T23:14:41+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/core-scientific-holders-got-wrong-231441887.html?.tsrc=rss"
+  },
+  {
+    "id": "n1499991f71",
+    "headline": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "AMD"
+    ],
+    "ts": "2026-12-01T22:54:47+00:00",
+    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss"
+  },
+  {
+    "id": "n76c8205840",
+    "headline": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "AVGO"
+    ],
+    "ts": "2026-12-01T22:22:50+00:00",
+    "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss"
+  },
+  {
+    "id": "nf3eb701e3e",
+    "headline": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "INTC"
+    ],
+    "ts": "2026-12-01T22:18:00+00:00",
+    "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss"
+  },
+  {
+    "id": "n31f6720af7",
+    "headline": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "SMH"
+    ],
+    "ts": "2026-12-01T22:14:03+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-221403740.html?.tsrc=rss"
+  },
+  {
+    "id": "nc061e4a035",
+    "headline": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-01T22:01:02+00:00",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/?.tsrc=rss"
+  },
+  {
+    "id": "n898dc545fa",
+    "headline": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ASML"
+    ],
+    "ts": "2026-12-01T21:45:54+00:00",
+    "url": "https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/?.tsrc=rss"
+  },
+  {
+    "id": "ne358e16ed0",
+    "headline": "Oracle (ORCL) Stock Dips While Market Gains: Key Facts",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ORCL"
+    ],
+    "ts": "2026-12-01T21:45:02+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-dips-while-214502873.html?.tsrc=rss"
+  },
+  {
+    "id": "nc31950c7eb",
+    "headline": "Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today\u2019s Market",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-01T21:42:00+00:00",
+    "url": "https://finance.yahoo.com/m/8be73f57-9ca2-377e-b2e3-a519524dad17/nvidia%2C-cerebras%2C-bloom.html?.tsrc=rss"
+  },
+  {
+    "id": "n1943aca431",
+    "headline": "Why Bloom Energy's Risks Could Look Smaller Inside 3 ETFs",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "BE"
+    ],
+    "ts": "2026-12-01T21:11:34+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energys-risks-could-211134671.html?.tsrc=rss"
+  },
+  {
+    "id": "nc1ccc31ccd",
+    "headline": "TSMC vs ASML: which chip stock offers better value",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ASML"
+    ],
+    "ts": "2026-12-01T21:01:04+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html?.tsrc=rss"
+  },
+  {
+    "id": "n2104cc5ba2",
+    "headline": "Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ORCL"
+    ],
+    "ts": "2026-12-01T20:56:00+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-orcl-looks-cheap-205600194.html?.tsrc=rss"
+  },
+  {
+    "id": "nf802c46b3c",
+    "headline": "Update: US Equity Indexes Advance as Communication Services, Technology Boost AI Trade",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "SMH"
+    ],
+    "ts": "2026-12-01T20:52:46+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-205246376.html?.tsrc=rss"
+  },
+  {
+    "id": "nf84dd2a1a1",
+    "headline": "Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "AVGO"
+    ],
+    "ts": "2026-12-01T20:49:18+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-names-top-chip-stocks-204918254.html?.tsrc=rss"
+  },
+  {
+    "id": "nf8e818ce17",
+    "headline": "AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI\u2019s \u201cMost Transformative Applications\u201d",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "INTC"
+    ],
+    "ts": "2026-12-01T20:32:01+00:00",
+    "url": "https://www.tikr.com/blog/amd-soars-9-on-multiyear-waymo-chip-deal-in-one-of-physical-ais-most-transformative-applications?ref=yahoofinance&tlnk=yf-261201-p23j3q8v&.tsrc=rss"
+  },
+  {
+    "id": "nf98a686ca7",
+    "headline": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "AVGO"
+    ],
+    "ts": "2026-12-01T20:23:46+00:00",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html?.tsrc=rss"
+  },
+  {
+    "id": "ne6574be589",
+    "headline": "Congress Doesn't Have 'Acumen' to Get Answers on Huang, Says Riggleman",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "INTC"
+    ],
+    "ts": "2026-12-01T19:51:27+00:00",
+    "url": "https://finance.yahoo.com/video/congress-doesnt-acumen-answers-huang-195127073.html?.tsrc=rss"
+  },
+  {
+    "id": "nb82bb015af",
+    "headline": "What Is Driving The Move In CoreWeave Stock?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-01T19:15:21+00:00",
+    "url": "https://www.trefis.com/stock/crwv/articles/630198/what-is-driving-the-move-in-coreweave-stock/2026-12-01?.tsrc=rss"
+  },
+  {
+    "id": "ne662915724",
+    "headline": "ASML Holding (ENXTAM:ASML) Could See A 10% Revenue Hit By 2028",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ASML"
+    ],
+    "ts": "2026-12-01T19:13:43+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-enxtam-asml-could-191343436.html?.tsrc=rss"
+  },
+  {
+    "id": "nfb708f8c72",
+    "headline": "Oracle's CEO Says Growth Is Strong. True?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ORCL"
+    ],
+    "ts": "2026-12-01T19:04:53+00:00",
+    "url": "https://www.trefis.com/stock/orcl/articles/630180/oracle-s-ceo-says-growth-is-strong-true/2026-12-01?.tsrc=rss"
+  },
+  {
+    "id": "n369b03d504",
+    "headline": "Oracle Stocks Move Lower as Fiscal Q2 Closes Ahead of Earnings",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ORCL"
+    ],
+    "ts": "2026-12-01T18:56:41+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-move-lower-fiscal-185641458.html?.tsrc=rss"
+  },
+  {
+    "id": "n4ee2b71f57",
+    "headline": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ASML"
+    ],
+    "ts": "2026-12-01T18:40:02+00:00",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/01/asml-vs-taiwan-semiconductor-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+  },
+  {
+    "id": "n3e71f0f41d",
+    "headline": "ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ASML"
+    ],
+    "ts": "2026-12-01T18:15:23+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-euv-monopoly-181523375.html?.tsrc=rss"
+  },
+  {
+    "id": "n50e27c4655",
+    "headline": "Update: Communication Services, Technology Push US Equity Indexes Higher Amid Soaring Treasury Yields",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "SMH"
+    ],
+    "ts": "2026-12-01T17:42:54+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-push-us-174254492.html?.tsrc=rss"
+  },
+  {
+    "id": "n82f4cec340",
+    "headline": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "INTC"
+    ],
+    "ts": "2026-12-01T17:13:34+00:00",
+    "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss"
+  },
+  {
+    "id": "n665e5e5cd2",
+    "headline": "What Sent CoreWeave Stock Higher?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-01T17:01:24+00:00",
+    "url": "https://www.trefis.com/stock/crwv/articles/630113/what-sent-coreweave-stock-higher/2026-12-01?.tsrc=rss"
+  },
+  {
+    "id": "nf42789a0e8",
+    "headline": "Nebius Soars 12% After Making Nasdaq-100 Cut, Expanding Enterprise Reach: Nvidia Hails \u201cA Strong Model\u201d",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-01T16:12:41+00:00",
+    "url": "https://www.tikr.com/blog/nebius-soars-12-after-making-nasdaq-100-cut-expanding-enterprise-reach-nvidia-hails-a-strong-model?ref=yahoofinance&tlnk=yf-261201-r5536wvx&.tsrc=rss"
+  },
+  {
+    "id": "n88575007bc",
+    "headline": "Will Oracle (ORCL) Beat Estimates Again in Its Next Earnings Report?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "ORCL"
+    ],
+    "ts": "2026-12-01T16:10:02+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-beat-estimates-again-161002554.html?.tsrc=rss"
+  },
+  {
+    "id": "nbe42f18bfe",
+    "headline": "Musk Plugs Colossus 2 Into TVA at \u201cHalf a Megavolt.\u201d Solaris Has a Big Problem",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "SEI"
+    ],
+    "ts": "2026-12-01T15:12:01+00:00",
+    "url": "https://www.tikr.com/blog/musk-plugs-colossus-2-into-tva-at-half-a-megavolt-solaris-has-a-big-problem?ref=yahoofinance&tlnk=yf-261201-h7mrh33p&.tsrc=rss"
+  },
+  {
+    "id": "n9af6971be8",
+    "headline": "Can Corning's Healthcare Innovations Create New Growth Opportunities?",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "GLW"
+    ],
+    "ts": "2026-12-01T13:21:00+00:00",
+    "url": "https://finance.yahoo.com/healthcare/articles/cornings-healthcare-innovations-create-growth-132100816.html?.tsrc=rss"
+  },
+  {
+    "id": "n970dfc4007",
+    "headline": "How U.S. Manufacturing Expansion Will Impact Corning (GLW) Stock",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "GLW"
+    ],
+    "ts": "2026-12-01T13:08:47+00:00",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/u-manufacturing-expansion-impact-corning-130847355.html?.tsrc=rss"
+  },
+  {
+    "id": "nce4ed39a7e",
+    "headline": "Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "VST"
+    ],
+    "ts": "2026-12-01T13:00:00+00:00",
+    "url": "https://finance.yahoo.com/energy/articles/enphase-energy-vistra-partner-expand-130000958.html?.tsrc=rss"
+  },
+  {
+    "id": "n0e3c590ada",
+    "headline": "CoreWeave to Power Qureight\u2019s Chest Imaging Foundation Model for Lung and Heart Disease Research",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "CRWV"
+    ],
+    "ts": "2026-12-01T10:00:00+00:00",
+    "url": "https://finance.yahoo.com/healthcare/articles/coreweave-power-qureight-chest-imaging-100000416.html?.tsrc=rss"
+  },
+  {
+    "id": "nc00cd4819f",
+    "headline": "VanEck Semiconductor ETF Just Had Its Worst Month of 2026. Here's Why I See It as the Best Buying Opportunity of the Year.",
+    "source": "Yahoo Finance",
+    "tickers": [
+      "SMH"
+    ],
+    "ts": "2026-12-01T03:11:02+00:00",
+    "url": "https://www.fool.com/investing/2026/11/30/vaneck-semiconductor-etf-just-had-its-worst-month-of-2026-here-s-why-i-see-it-as-the-best-buying-opportunity-of-the-year/?.tsrc=rss"
+  },
+  {
     "id": "n7fb551da83",
     "headline": "Nvidia hosts GTC DC event, as CEO Jensen Huang testifies across town",
     "source": "Yahoo Finance",
@@ -48,455 +498,5 @@
     ],
     "ts": "2026-11-30T18:52:36+00:00",
     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html?.tsrc=rss"
-  },
-  {
-    "id": "n7786586242",
-    "headline": "Broadcom, AMD and Micron Offer Nvidia\u2019s AI Exposure \u201cWithout All the Drama,\u201d per Gil Luria",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "AVGO"
-    ],
-    "ts": "2026-11-30T18:38:49+00:00",
-    "url": "https://www.tikr.com/blog/broadcom-amd-and-micron-offer-nvidias-ai-exposure-without-all-the-drama-per-gil-luria?ref=yahoofinance&tlnk=yf-261130-4969fc6v&.tsrc=rss"
-  },
-  {
-    "id": "n822d35f843",
-    "headline": "Oracle stock is crumbling as investors rush to insure against potential debt disaster",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ORCL"
-    ],
-    "ts": "2026-11-30T18:35:46+00:00",
-    "url": "https://finance.yahoo.com/technology/article/oracle-stock-is-crumbling-as-investors-rush-to-insure-against-potential-debt-disaster-183546044.html?.tsrc=rss"
-  },
-  {
-    "id": "n1f18da799b",
-    "headline": "Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "AVGO"
-    ],
-    "ts": "2026-11-30T18:34:48+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-10-stocks-183448848.html?.tsrc=rss"
-  },
-  {
-    "id": "nc2ef802f94",
-    "headline": "Why Bloom Energy Stock Popped Today",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-30T18:28:49+00:00",
-    "url": "https://www.fool.com/investing/2026/11/30/why-bloom-energy-stock-popped-today/?.tsrc=rss"
-  },
-  {
-    "id": "nbe5fe865e7",
-    "headline": "JPMorgan Names ASML Its Top European Chip Stock",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ASML"
-    ],
-    "ts": "2026-11-30T18:27:23+00:00",
-    "url": "https://finance.yahoo.com/technology/articles/jpmorgan-names-asml-top-european-182723099.html?.tsrc=rss"
-  },
-  {
-    "id": "na119fefc5d",
-    "headline": "CoreWeave Stocks Jump 8.36% as Neocloud Shares Rebound From AI Selloff",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-30T18:20:44+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stocks-jump-8-36-182044868.html?.tsrc=rss"
-  },
-  {
-    "id": "nc569f88d0b",
-    "headline": "Oracle Stocks Climb 3.61% as Hyperscalers Bounce on Fiscal Quarter's Final Day",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ORCL"
-    ],
-    "ts": "2026-11-30T18:13:50+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-climb-3-61-181350237.html?.tsrc=rss"
-  },
-  {
-    "id": "n9fb9af20e7",
-    "headline": "How Risky Is Intel Stock If The Market Turns?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "INTC"
-    ],
-    "ts": "2026-11-30T18:12:32+00:00",
-    "url": "https://www.trefis.com/stock/intc/articles/629581/how-risky-is-intel-stock-if-the-market-turns/2026-11-30?.tsrc=rss"
-  },
-  {
-    "id": "n6d680548fe",
-    "headline": "Why Broadcom Stock Popped Today",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "AVGO"
-    ],
-    "ts": "2026-11-30T18:11:47+00:00",
-    "url": "https://www.fool.com/investing/2026/11/30/why-broadcom-stock-popped-today/?.tsrc=rss"
-  },
-  {
-    "id": "nd7ab15df97",
-    "headline": "Raised EBITDA Outlook Might Change The Case For Investing In Vistra Stock (VST)",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-11-30T18:08:59+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/raised-ebitda-outlook-might-change-180859932.html?.tsrc=rss"
-  },
-  {
-    "id": "n66a598752f",
-    "headline": "Did Earnings Report Focus Just Shift Morgan Stanley (MS) Investment Narrative?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-30T18:08:30+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-report-focus-just-180830904.html?.tsrc=rss"
-  },
-  {
-    "id": "n348b5ddcc1",
-    "headline": "Broadcom Stocks Climb 4.40% as AI Chip Rebound Builds Before December 9 Results",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "AVGO"
-    ],
-    "ts": "2026-11-30T18:07:48+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-climb-4-40-180748955.html?.tsrc=rss"
-  },
-  {
-    "id": "n1a4b0c4489",
-    "headline": "AMD, Nvidia Reportedly Cut Gaming GPU Supply as Memory Costs Rise",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "AMD"
-    ],
-    "ts": "2026-11-30T17:57:43+00:00",
-    "url": "https://finance.yahoo.com/technology/articles/amd-nvidia-reportedly-cut-gaming-175743833.html?.tsrc=rss"
-  },
-  {
-    "id": "n1bf782c2e9",
-    "headline": "Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ORCL"
-    ],
-    "ts": "2026-11-30T17:45:48+00:00",
-    "url": "https://247wallst.com/investing/2026/11/30/oracles-664-billion-ai-backlog-is-now-double-its-market-cap-why-im-buying-the-57-crash-at-107/?.tsrc=rss"
-  },
-  {
-    "id": "n90c6c99843",
-    "headline": "JPMorgan reiterated this semi equipment stock as a top pick at 1997 lows",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ASML"
-    ],
-    "ts": "2026-11-30T17:37:25+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-reiterated-semi-equipment-stock-173725049.html?.tsrc=rss"
-  },
-  {
-    "id": "n9638d9fc94",
-    "headline": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-30T17:36:53+00:00",
-    "url": "https://finance.yahoo.com/video/coreweave-kicks-off-sale-4-173653103.html?.tsrc=rss"
-  },
-  {
-    "id": "n25fffb0ccb",
-    "headline": "The AMDL 2X AMD ETF Has Doubled in 2026. Could This Leveraged AMD Fund Double Again in 2027?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "AMD"
-    ],
-    "ts": "2026-11-30T17:04:51+00:00",
-    "url": "https://247wallst.com/investing/2026/11/30/the-amdl-2x-amd-etf-has-doubled-in-2026-could-this-leveraged-amd-fund-double-again-in-2027/?.tsrc=rss"
-  },
-  {
-    "id": "n8fba13d5b5",
-    "headline": "The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "INTC"
-    ],
-    "ts": "2026-11-30T17:03:09+00:00",
-    "url": "https://247wallst.com/investing/2026/11/30/the-intw-2x-intel-etf-just-gained-26-in-a-week-could-the-bulls-double-their-money-with-this-leveraged-intc-fund/?.tsrc=rss"
-  },
-  {
-    "id": "nfe25531c40",
-    "headline": "Michael Burry Is Almost All Long, but He Wants You to Read This AI Debt Warning First",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ORCL"
-    ],
-    "ts": "2026-11-30T16:43:11+00:00",
-    "url": "https://247wallst.com/investing/2026/11/30/michael-burry-is-almost-all-long-but-he-wants-you-to-read-this-ai-debt-warning-first/?.tsrc=rss"
-  },
-  {
-    "id": "na10e918081",
-    "headline": "CoreWeave launches $4.3B leveraged loan to finance GPUs",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-30T16:36:46+00:00",
-    "url": "https://pitchbook.com/news/articles/coreweave-launches-4-3b-leveraged-loan-to-finance-gpus?.tsrc=rss"
-  },
-  {
-    "id": "n3fa6d959ac",
-    "headline": "CoreWeave Reportedly Launches $4.3B Loan Sale To Finance Nvidia GPUs",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-30T16:15:39+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-reportedly-launches-4-3-b-loan-sale-to-finance-nvidia-gp-us/cNR4kvbR985?.tsrc=rss"
-  },
-  {
-    "id": "nfcb8fa4ad9",
-    "headline": "Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "AVGO"
-    ],
-    "ts": "2026-11-30T16:05:38+00:00",
-    "url": "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html?.tsrc=rss"
-  },
-  {
-    "id": "n0db8e88103",
-    "headline": "Bloom Energy Stock Is on Sale After Its Plunge. Wall Street Is Ready to Pounce.",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-30T15:46:00+00:00",
-    "url": "https://finance.yahoo.com/m/7a26c2a7-fce6-3790-ba72-131fa4595479/bloom-energy-stock-is-on-sale.html?.tsrc=rss"
-  },
-  {
-    "id": "n0dfa108b67",
-    "headline": "Global Embedded Graphics Processing Unit (GPU) Module Market Report 2026 | NVIDIA, Intel, AMD and Advantech Accelerate Edge AI, Robotics and Rugged Modules Toward $6.56B by 2030",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "INTC"
-    ],
-    "ts": "2026-11-30T15:45:00+00:00",
-    "url": "https://finance.yahoo.com/technology/articles/global-embedded-graphics-processing-unit-154500815.html?.tsrc=rss"
-  },
-  {
-    "id": "nfe98211bd6",
-    "headline": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "INTC"
-    ],
-    "ts": "2026-11-30T15:44:00+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/global-edge-artificial-intelligence-ai-154400480.html?.tsrc=rss"
-  },
-  {
-    "id": "n40a5e6ecbc",
-    "headline": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ORCL"
-    ],
-    "ts": "2026-11-30T15:32:55+00:00",
-    "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html?.tsrc=rss"
-  },
-  {
-    "id": "ncc647c8123",
-    "headline": "Does Friday's Gain Matter For Bloom Energy Stock?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-30T14:56:20+00:00",
-    "url": "https://www.trefis.com/stock/be/articles/629778/does-friday-s-gain-matter-for-bloom-energy-stock/2026-11-30?.tsrc=rss"
-  },
-  {
-    "id": "n17b648fcc2",
-    "headline": "ASML reports transactions under its current share buyback program",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ASML"
-    ],
-    "ts": "2026-11-30T13:00:00+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-under-current-130000798.html?.tsrc=rss"
-  },
-  {
-    "id": "n05fe89b70c",
-    "headline": "Should Exelon Holders Look At Vistra Instead?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "VST"
-    ],
-    "ts": "2026-11-30T12:51:14+00:00",
-    "url": "https://www.trefis.com/stock/exc/articles/629593/should-exelon-holders-look-at-vistra-instead/2026-11-30?.tsrc=rss"
-  },
-  {
-    "id": "nd4b616747f",
-    "headline": "ASML's Cash Generation Strengthens, But is the Growth Sustainable?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ASML"
-    ],
-    "ts": "2026-11-30T12:25:00+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/asmls-cash-generation-strengthens-growth-122500655.html?.tsrc=rss"
-  },
-  {
-    "id": "naf3f407f4e",
-    "headline": "Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "SMH"
-    ],
-    "ts": "2026-11-30T11:19:06+00:00",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/chip-still-hip-wall-street-111906913.html?.tsrc=rss"
-  },
-  {
-    "id": "ndd3e4fe67b",
-    "headline": "ASML's 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ASML"
-    ],
-    "ts": "2026-11-30T11:01:22+00:00",
-    "url": "https://finance.yahoo.com/technology/articles/asml-2028-sales-face-10-110122354.html?.tsrc=rss"
-  },
-  {
-    "id": "n7a24fc884f",
-    "headline": "Acorns CEO: You should get to decide where your tax dollars go",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "INTC"
-    ],
-    "ts": "2026-11-30T11:00:00+00:00",
-    "url": "https://finance.yahoo.com/video/acorns-ceo-you-should-get-to-decide-where-your-tax-dollars-go-153852375.html?.tsrc=rss"
-  },
-  {
-    "id": "na4596b7b48",
-    "headline": "3 Stocks Up More Than 20% This Year That I Think Are Still Buys",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "BE"
-    ],
-    "ts": "2026-11-30T08:47:02+00:00",
-    "url": "https://www.fool.com/investing/2026/11/30/3-stocks-up-more-than-20-this-year-that-i-think-are-still-buys/?.tsrc=rss"
-  },
-  {
-    "id": "n3e6d01c5cf",
-    "headline": "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "NVDA"
-    ],
-    "ts": "2026-11-29T15:30:02+00:00",
-    "url": "https://www.fool.com/investing/2026/11/29/jensen-huang-is-back-at-nvidia-here-are-3-beaten-up-ai-infrastructure-stocks-to-buy-now-you-ve-probably-never-heard-of-2-of-them/?.tsrc=rss"
-  },
-  {
-    "id": "n22b828e80a",
-    "headline": "Stock Prices and Earnings Estimates Are Moving in Opposite Directions. Here\u2019s What That Means for Investors.",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "NVDA"
-    ],
-    "ts": "2026-11-29T15:15:02+00:00",
-    "url": "https://www.fool.com/investing/2026/11/29/stock-prices-earnings-estimates-moving-opposite-directions-what-means-investors/?.tsrc=rss"
-  },
-  {
-    "id": "n24dc7c701f",
-    "headline": "Plugging Into the Trillion-Dollar AI Real Estate Boom",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "APLD"
-    ],
-    "ts": "2026-11-29T15:10:00+00:00",
-    "url": "https://www.marketbeat.com/articles/plugging-into-the-trillion-dollar-ai-real-estate-boom/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
-  },
-  {
-    "id": "nfc48406c60",
-    "headline": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "NVDA"
-    ],
-    "ts": "2026-11-29T14:32:02+00:00",
-    "url": "https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/?.tsrc=rss"
-  },
-  {
-    "id": "n18b96a3142",
-    "headline": "Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "NVDA"
-    ],
-    "ts": "2026-11-29T14:05:56+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/why-nvidia-nvda-tied-44-140556040.html?.tsrc=rss"
-  },
-  {
-    "id": "n792366d477",
-    "headline": "Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "NVDA"
-    ],
-    "ts": "2026-11-29T14:04:54+00:00",
-    "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due-after.html?.tsrc=rss"
-  },
-  {
-    "id": "n4968c44bc8",
-    "headline": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-29T14:02:34+00:00",
-    "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-neoclouds.html?.tsrc=rss"
-  },
-  {
-    "id": "n2edcf64c7e",
-    "headline": "OpenAI May Not Make the \u201cLikely Survivor List,\u201d per Steve Jurvetson. That\u2019s a Big Problem for Oracle",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "ORCL"
-    ],
-    "ts": "2026-11-29T11:58:17+00:00",
-    "url": "https://www.tikr.com/blog/openai-may-not-make-the-likely-survivor-list-per-steve-jurvetson-thats-a-big-problem-for-oracle?ref=yahoofinance&tlnk=yf-261129-xp8f7w6j&.tsrc=rss"
-  },
-  {
-    "id": "n508b034f38",
-    "headline": "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-29T09:06:31+00:00",
-    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-now-faces-tighter-090631054.html?.tsrc=rss"
-  },
-  {
-    "id": "n6045efaa4e",
-    "headline": "George Soros, Cathie Wood and 2 Other Famous Investors Own CoreWeave. Here\u2019s Who Bought and Sold Recently",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "CRWV"
-    ],
-    "ts": "2026-11-29T08:00:36+00:00",
-    "url": "https://www.tikr.com/blog/george-soros-cathie-wood-and-2-other-famous-investors-own-coreweave-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261129-vg8j35fc&.tsrc=rss"
-  },
-  {
-    "id": "n9736e52f33",
-    "headline": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia\u2019s AI Crown In 2027, Says Beth Kindig \u2014 Analyst Sees Two Chipmakers Heading For A Showdown",
-    "source": "Yahoo Finance",
-    "tickers": [
-      "AMD"
-    ],
-    "ts": "2026-11-29T07:33:13+00:00",
-    "url": "https://stocktwits.com/news-articles/markets/equity/amd-stock-versus-nvda-stock-2027/cNRPCA6R9nL?.tsrc=rss"
   }
 ]
