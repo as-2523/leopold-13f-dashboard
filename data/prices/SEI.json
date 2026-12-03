@@ -1,19 +1,11 @@
 {
   "ticker": "SEI",
-  "current_price": 71.0,
-  "prev_close": 64.71,
-  "day_change_pct": 9.72,
+  "current_price": 74.27,
+  "prev_close": 71.0,
+  "day_change_pct": 4.61,
   "week_52_high": 86.19,
   "week_52_low": 40.38,
   "history": [
-    {
-      "date": "2026-07-27",
-      "open": 55.421,
-      "high": 56.5537,
-      "low": 51.4588,
-      "close": 52.4867,
-      "volume": 4147000
-    },
     {
       "date": "2026-07-28",
       "open": 50.0914,
@@ -725,8 +717,16 @@
       "low": 66.365,
       "close": 71.0,
       "volume": 3305500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 70.29,
+      "high": 75.56,
+      "low": 69.28,
+      "close": 74.27,
+      "volume": 2770000
     }
   ],
-  "as_of": "2026-12-02T03:10:00.369507+00:00",
+  "as_of": "2026-12-03T07:54:46.555341+00:00",
   "stale": false
 }

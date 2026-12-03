@@ -1,19 +1,11 @@
 {
   "ticker": "MRVL",
-  "current_price": 153.67,
-  "prev_close": 144.93,
-  "day_change_pct": 6.03,
+  "current_price": 153.92,
+  "prev_close": 153.67,
+  "day_change_pct": 0.16,
   "week_52_high": 329.88,
   "week_52_low": 70.69,
   "history": [
-    {
-      "date": "2026-07-27",
-      "open": 198.6766,
-      "high": 199.7464,
-      "low": 181.7203,
-      "close": 189.1287,
-      "volume": 21637700
-    },
     {
       "date": "2026-07-28",
       "open": 179.9607,
@@ -724,9 +716,17 @@
       "high": 155.57,
       "low": 146.78,
       "close": 153.67,
-      "volume": 52612000
+      "volume": 53485200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 144.7,
+      "high": 155.19,
+      "low": 144.0,
+      "close": 153.92,
+      "volume": 49470400
     }
   ],
-  "as_of": "2026-12-02T03:10:18.629359+00:00",
+  "as_of": "2026-12-03T07:55:02.406679+00:00",
   "stale": false
 }
