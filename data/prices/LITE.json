@@ -1,8 +1,8 @@
 {
   "ticker": "LITE",
-  "current_price": 565.15,
+  "current_price": 577.87,
   "prev_close": 612.64,
-  "day_change_pct": -7.75,
+  "day_change_pct": -5.68,
   "week_52_high": 1143.0,
   "week_52_low": 309.07,
   "history": [
@@ -716,17 +716,17 @@
       "high": 635.16,
       "low": 593.5,
       "close": 612.64,
-      "volume": 4128200
+      "volume": 4150700
     },
     {
       "date": "2026-12-04",
-      "open": 573.78,
-      "high": 586.0,
-      "low": 562.91,
-      "close": 565.15,
-      "volume": 941807
+      "open": 573.0,
+      "high": 591.693,
+      "low": 559.26,
+      "close": 577.87,
+      "volume": 3738500
     }
   ],
-  "as_of": "2026-12-04T15:07:47.574758+00:00",
+  "as_of": "2026-12-05T15:48:51.447237+00:00",
   "stale": false
 }
