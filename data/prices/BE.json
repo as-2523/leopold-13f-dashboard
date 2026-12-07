@@ -1,19 +1,11 @@
 {
   "ticker": "BE",
-  "current_price": 215.51,
-  "prev_close": 227.18,
-  "day_change_pct": -5.14,
+  "current_price": 193.52,
+  "prev_close": 215.51,
+  "day_change_pct": -10.2,
   "week_52_high": 351.28,
   "week_52_low": 75.7,
   "history": [
-    {
-      "date": "2026-07-30",
-      "open": 186.25,
-      "high": 215.74,
-      "low": 184.88,
-      "close": 207.12,
-      "volume": 35304300
-    },
     {
       "date": "2026-07-31",
       "open": 230.775,
@@ -725,8 +717,16 @@
       "low": 208.82,
       "close": 215.51,
       "volume": 15269400
+    },
+    {
+      "date": "2026-12-07",
+      "open": 201.49,
+      "high": 202.0,
+      "low": 189.64,
+      "close": 193.52,
+      "volume": 11583634
     }
   ],
-  "as_of": "2026-12-06T15:50:23.310347+00:00",
+  "as_of": "2026-12-07T19:58:10.522976+00:00",
   "stale": false
 }
