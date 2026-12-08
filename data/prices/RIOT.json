@@ -1,19 +1,11 @@
 {
   "ticker": "RIOT",
-  "current_price": 17.53,
-  "prev_close": 18.63,
-  "day_change_pct": -5.9,
+  "current_price": 17.29,
+  "prev_close": 17.54,
+  "day_change_pct": -1.43,
   "week_52_high": 30.32,
   "week_52_low": 11.5,
   "history": [
-    {
-      "date": "2026-07-31",
-      "open": 22.985,
-      "high": 23.15,
-      "low": 20.02,
-      "close": 20.17,
-      "volume": 20987900
-    },
     {
       "date": "2026-08-03",
       "open": 19.62,
@@ -716,17 +708,25 @@
       "high": 19.94,
       "low": 18.38,
       "close": 18.63,
-      "volume": 23124700
+      "volume": 23190800
     },
     {
       "date": "2026-12-07",
-      "open": 17.957,
+      "open": 17.995,
       "high": 18.38,
-      "low": 17.38,
-      "close": 17.535,
-      "volume": 11778092
+      "low": 17.375,
+      "close": 17.54,
+      "volume": 16630800
+    },
+    {
+      "date": "2026-12-08",
+      "open": 17.64,
+      "high": 17.71,
+      "low": 16.76,
+      "close": 17.29,
+      "volume": 7552317
     }
   ],
-  "as_of": "2026-12-07T19:58:19.538659+00:00",
+  "as_of": "2026-12-08T18:51:52.456700+00:00",
   "stale": false
 }
