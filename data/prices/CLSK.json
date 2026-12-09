@@ -1,19 +1,11 @@
 {
   "ticker": "CLSK",
-  "current_price": 4.655,
-  "prev_close": 4.73,
-  "day_change_pct": -1.59,
+  "current_price": 5.33,
+  "prev_close": 4.725,
+  "day_change_pct": 12.8,
   "week_52_high": 19.17,
   "week_52_low": 4.41,
   "history": [
-    {
-      "date": "2026-08-03",
-      "open": 13.51,
-      "high": 14.735,
-      "low": 13.22,
-      "close": 14.65,
-      "volume": 19278600
-    },
     {
       "date": "2026-08-04",
       "open": 14.35,
@@ -716,17 +708,25 @@
       "high": 4.835,
       "low": 4.46,
       "close": 4.73,
-      "volume": 17328200
+      "volume": 17351600
     },
     {
       "date": "2026-12-08",
       "open": 4.74,
-      "high": 4.76,
+      "high": 4.775,
       "low": 4.41,
-      "close": 4.655,
-      "volume": 9694332
+      "close": 4.725,
+      "volume": 17847800
+    },
+    {
+      "date": "2026-12-09",
+      "open": 4.82,
+      "high": 5.35,
+      "low": 4.82,
+      "close": 5.33,
+      "volume": 22863924
     }
   ],
-  "as_of": "2026-12-08T18:51:51.212892+00:00",
+  "as_of": "2026-12-09T21:26:12.330267+00:00",
   "stale": false
 }

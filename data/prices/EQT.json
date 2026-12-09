@@ -1,19 +1,11 @@
 {
   "ticker": "EQT",
-  "current_price": 50.465,
-  "prev_close": 50.23,
-  "day_change_pct": 0.47,
+  "current_price": 51.11,
+  "prev_close": 50.46,
+  "day_change_pct": 1.29,
   "week_52_high": 68.24,
   "week_52_low": 47.94,
   "history": [
-    {
-      "date": "2026-08-03",
-      "open": 52.3805,
-      "high": 53.4041,
-      "low": 52.2215,
-      "close": 53.2252,
-      "volume": 5073300
-    },
     {
       "date": "2026-08-04",
       "open": 52.3408,
@@ -721,12 +713,20 @@
     {
       "date": "2026-12-08",
       "open": 50.55,
-      "high": 51.25,
+      "high": 51.26,
       "low": 50.05,
-      "close": 50.465,
-      "volume": 3634726
+      "close": 50.46,
+      "volume": 6843800
+    },
+    {
+      "date": "2026-12-09",
+      "open": 50.8,
+      "high": 52.0,
+      "low": 50.4901,
+      "close": 51.11,
+      "volume": 7451939
     }
   ],
-  "as_of": "2026-12-08T18:51:44.728013+00:00",
+  "as_of": "2026-12-09T21:26:06.243309+00:00",
   "stale": false
 }
