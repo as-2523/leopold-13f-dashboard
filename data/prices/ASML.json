@@ -1,19 +1,11 @@
 {
   "ticker": "ASML",
-  "current_price": 1271.57,
-  "prev_close": 1313.11,
-  "day_change_pct": -3.16,
+  "current_price": 1271.99,
+  "prev_close": 1271.57,
+  "day_change_pct": 0.03,
   "week_52_high": 1999.96,
   "week_52_low": 1010.01,
   "history": [
-    {
-      "date": "2026-08-07",
-      "open": 1757.3916,
-      "high": 1758.9896,
-      "low": 1717.8438,
-      "close": 1738.6963,
-      "volume": 1064900
-    },
     {
       "date": "2026-08-10",
       "open": 1790.6478,
@@ -720,13 +712,21 @@
     },
     {
       "date": "2026-12-14",
+      "open": 1308.22,
+      "high": 1326.59,
+      "low": 1270.34,
+      "close": 1271.5699,
+      "volume": 1427700
+    },
+    {
+      "date": "2026-12-15",
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "close": NaN,
-      "volume": 1426268
+      "volume": 1104353
     }
   ],
-  "as_of": "2026-12-15T02:18:25.108552+00:00",
+  "as_of": "2026-12-16T02:29:41.679711+00:00",
   "stale": false
 }

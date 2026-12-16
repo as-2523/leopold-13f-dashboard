@@ -1,19 +1,11 @@
 {
   "ticker": "CORZ",
-  "current_price": 10.26,
-  "prev_close": 10.79,
-  "day_change_pct": -4.91,
+  "current_price": 10.41,
+  "prev_close": 10.26,
+  "day_change_pct": 1.46,
   "week_52_high": 30.46,
   "week_52_low": 9.96,
   "history": [
-    {
-      "date": "2026-08-07",
-      "open": 21.63,
-      "high": 21.645,
-      "low": 20.43,
-      "close": 21.01,
-      "volume": 8659000
-    },
     {
       "date": "2026-08-10",
       "open": 20.96,
@@ -720,13 +712,21 @@
     },
     {
       "date": "2026-12-14",
+      "open": 10.8,
+      "high": 11.285,
+      "low": 10.245,
+      "close": 10.26,
+      "volume": 16890200
+    },
+    {
+      "date": "2026-12-15",
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "close": NaN,
-      "volume": 16890018
+      "volume": 20834308
     }
   ],
-  "as_of": "2026-12-15T02:18:39.255148+00:00",
+  "as_of": "2026-12-16T02:29:53.523525+00:00",
   "stale": false
 }
