@@ -1,8 +1,8 @@
 {
   "ticker": "AVGO",
-  "current_price": 357.0,
+  "current_price": 360.68,
   "prev_close": 349.95,
-  "day_change_pct": 2.01,
+  "day_change_pct": 3.07,
   "week_52_high": 495.0,
   "week_52_low": 278.0,
   "history": [
@@ -716,17 +716,17 @@
       "high": 359.22,
       "low": 349.71,
       "close": 349.95,
-      "volume": 32745900
+      "volume": 32860700
     },
     {
       "date": "2026-12-16",
-      "open": 362.935,
-      "high": 365.45,
-      "low": 352.065,
-      "close": 357.095,
-      "volume": 13546091
+      "open": 362.94,
+      "high": 368.52,
+      "low": 352.07,
+      "close": 360.68,
+      "volume": 37713200
     }
   ],
-  "as_of": "2026-12-16T17:26:20.100958+00:00",
+  "as_of": "2026-12-17T13:32:23.350997+00:00",
   "stale": false
 }

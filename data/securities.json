@@ -4,87 +4,87 @@
     "exchange": "NGM",
     "sector": "ETF",
     "market_cap": null,
-    "pe_ratio": 27.570047,
+    "pe_ratio": 28.107107,
     "description": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index includes common stocks and depositary receipts of U.S. exchange-listed companies in the semiconductor industry. Such companies may include medium-capitalization companies and foreign companies that are listed on a U.S. exchange. The fund is non-diversified."
   },
   "NVDA": {
     "name": "NVIDIA Corporation",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 2875632123904,
-    "pe_ratio": 13.342762,
+    "market_cap": 2958719975424,
+    "pe_ratio": 13.241674,
     "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce "
   },
   "ORCL": {
     "name": "Oracle Corporation",
     "exchange": "NYQ",
     "sector": "Technology",
-    "market_cap": 336291561472,
-    "pe_ratio": 16.749224,
+    "market_cap": 352936624128,
+    "pe_ratio": 19.1843,
     "description": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, O"
   },
   "AVGO": {
     "name": "Broadcom Inc.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 1704185954304,
-    "pe_ratio": 38.345863,
-    "description": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. The company operates in two segments: Semiconductor Solutions and Infrastructure Software. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, cu"
+    "market_cap": 1721752879104,
+    "pe_ratio": 38.534187,
+    "description": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. It operates through Semiconductor Solutions and Infrastructure Software segments. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, custom touc"
   },
   "AMD": {
     "name": "Advanced Micro Devices, Inc.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 724852539392,
-    "pe_ratio": 93.5812,
+    "market_cap": 752144613376,
+    "pe_ratio": 97.104706,
     "description": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligence (AI) accelerators, microprocessors, and graphics processing units (GPUs) as standalone devices or as incorporated into accelerated processing units, chipsets, and data center and professional GPUs; and embedded processors and semi-custom system-on-chip (SoC) products, microprocessor and SoC develo"
   },
   "ASML": {
     "name": "ASML Holding N.V.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 508242657280,
-    "pe_ratio": 32.54393,
+    "market_cap": 512397443072,
+    "pe_ratio": 32.80997,
     "description": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers met"
   },
   "INTC": {
     "name": "Intel Corporation",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 277655584768,
-    "pe_ratio": 29.162527,
+    "market_cap": 285149757440,
+    "pe_ratio": 29.949648,
     "description": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates through three segments: CCG, DCAI, and Intel Foundry. The company offers client computing group products, including client and commercial CPUs, discrete client GPUs, edge computing, and connectivity products; data center and AI products, such as server CPUs, discrete GPUs, and networking products; a"
   },
   "GLW": {
     "name": "Corning Incorporated",
     "exchange": "NYQ",
     "sector": "Technology",
-    "market_cap": 88386207744,
-    "pe_ratio": 40.879482,
+    "market_cap": 90955333632,
+    "pe_ratio": 42.067726,
     "description": "Corning Incorporated operates in optical communications, display, specialty materials, automotive, and life sciences businesses in the United States, Canada, Mexico, Japan, Taiwan, China, South Korea, Germany, and internationally. The company provides optical fibers and cables; and hardware and equipment products, such as cable assemblies, fiber optic hardware and connectors, optical components and couplers, closures, network interface devices, and other accessories for the telecommunications in"
   },
   "BE": {
     "name": "Bloom Energy Corporation",
     "exchange": "NYQ",
     "sector": "Industrials",
-    "market_cap": 55424544768,
-    "pe_ratio": 106.51278,
+    "market_cap": 56772001792,
+    "pe_ratio": 109.10227,
     "description": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provides Bloom Electrolyzer for producing hydrogen. It sells its products through direct and indirect sales"
   },
   "SEI": {
     "name": "Solaris Energy Infrastructure, Inc.",
     "exchange": "NYQ",
     "sector": "Energy",
-    "market_cap": 6219941888,
-    "pe_ratio": 67.70217,
+    "market_cap": 6435042816,
+    "pe_ratio": 70.04348,
     "description": "Solaris Energy Infrastructure, Inc. provides modular and scalable equipment-based solutions for power generation, control and distribution, and management of raw materials used in the completion of oil and natural gas wells in the United States. It operates in Solaris Power Solutions and Solaris Logistics Solutions segments. The Solaris Power Solutions segment delivers power generation, control, and distribution solutions; and offers support to data center, energy, and other commercial and indus"
   },
   "VST": {
     "name": "Vistra Corp.",
     "exchange": "NYQ",
     "sector": "Utilities",
-    "market_cap": 43642761216,
-    "pe_ratio": 17.122501,
+    "market_cap": 44212948992,
+    "pe_ratio": 17.604053,
     "description": "Vistra Corp., together with its subsidiaries, operates as an integrated retail electricity and power generation company in the United States. The company operates through five segments: Retail, Texas, East, West, and Asset Closure. The company retails electricity and natural gas to residential, commercial, and industrial customers across states in the United States and the District of Columbia. It is also involved in electricity generation, wholesale energy purchases and sales, commodity risk ma"
   },
   "TLNE": {
@@ -99,128 +99,128 @@
     "name": "CoreWeave, Inc.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 24816949248,
-    "pe_ratio": -27.454865,
+    "market_cap": 26557007872,
+    "pe_ratio": -29.379883,
     "description": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such as Local Object Transport Accelerator; infrastructure control solutions, including CoreWeave Kuberne"
   },
   "APLD": {
     "name": "Applied Digital Corporation",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 3150873856,
-    "pe_ratio": -14.58485,
+    "market_cap": 3326258432,
+    "pe_ratio": -15.396674,
     "description": "Applied Digital Corporation designs, develops, and operates digital infrastructure solutions to high-performance computing (HPC) and artificial intelligence industries in North America. It operates through: Data Center Hosting, and HPC Hosting Business. The company provides energized infrastructure services to crypto mining customers; and cloud services to customers, such as AI and machine learning developers. It also engages in the designing, constructing, and operating of data centers to provi"
   },
   "VRT": {
     "name": "Vertiv Holdings Co",
     "exchange": "NYQ",
     "sector": "Industrials",
-    "market_cap": 68660121600,
-    "pe_ratio": 33.32897,
+    "market_cap": 69745991680,
+    "pe_ratio": 34.304924,
     "description": "Vertiv Holdings Co designs, manufactures, and services critical digital infrastructure technologies and life cycle services for data centers, communication networks, and commercial and industrial environments in the Americas, the Asia Pacific, Europe, the Middle East, and Africa. The company offers AC and DC power management products, low/medium voltage switchgear, busbar, thermal management products, air cooled and liquid cooled thermal management products, integrated modular solutions, racks, "
   },
   "CORZ": {
     "name": "Core Scientific, Inc.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 3352867584,
-    "pe_ratio": 57.63904,
+    "market_cap": 3451149568,
+    "pe_ratio": 59.328606,
     "description": "Core Scientific, Inc. provides infrastructure for high-density colocation services and digital asset mining in the United States. It operates through three segments: Colocation, Digital Asset Self-Mining, and Digital Asset Hosted Mining. The company offers space, power, cooling, facilities operations, security, and other services to third-party customers to support workloads for machine learning and artificial intelligence; deployment, monitoring, troubleshooting, optimization, and maintenance o"
   },
   "IREN": {
     "name": "IREN Limited",
     "exchange": "NMS",
     "sector": "Financial Services",
-    "market_cap": 4989381632,
-    "pe_ratio": 43.546295,
+    "market_cap": 5215352320,
+    "pe_ratio": 45.518517,
     "description": "IREN Limited operates as a vertically integrated AI cloud services platform in Australia and Canada. It develops, owns, and operates data centers, including the associated land, grid connections, and substations, as well as buildings and cooling. The company also owns and operates compute layers, such as GPUs, CPUs, storage, servers, and networking deployed within that data center infrastructure; and software layers comprising managed services and enterprise support that enables customers to dep"
   },
   "CLSK": {
     "name": "CleanSpark, Inc.",
     "exchange": "NCM",
     "sector": "Financial Services",
-    "market_cap": 1092134912,
-    "pe_ratio": -1.9289752,
+    "market_cap": 1161873408,
+    "pe_ratio": -2.0521502,
     "description": "CleanSpark, Inc. operates as a data center developer in the United States. The company operates through two segments: Bitcoin Mining and Data Center Infrastructure. It develops data centre infrastructure for AI and HPC hosting and leasing, as well as owns, leases, and operates data centers and power assets. The company was formerly known as Stratean Inc. and changed its name to CleanSpark, Inc. in November 2016. CleanSpark, Inc. was incorporated in 1987 and is headquartered in Henderson, Nevada."
   },
   "RIOT": {
     "name": "Riot Platforms, Inc.",
     "exchange": "NCM",
     "sector": "Financial Services",
-    "market_cap": 6068337664,
-    "pe_ratio": -17.90678,
+    "market_cap": 6280579584,
+    "pe_ratio": -18.533075,
     "description": "Riot Platforms, Inc., together with its subsidiaries, operates as a Bitcoin mining company in the United States. It operates in two segments, Bitcoin Mining and Engineering. The company offers comprehensive and critical infrastructure for bitcoin mining and data center services at its facilities. The company also designs and manufactures power distribution equipment and engineered-to-order electrical products; and electricity distribution product design, manufacturing, and installation services "
   },
   "LITE": {
     "name": "Lumentum Holdings Inc.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 54883418112,
-    "pe_ratio": 15.094067,
+    "market_cap": 57171394560,
+    "pe_ratio": 15.723308,
     "description": "Lumentum Holdings Inc. manufactures and sells optical and photonic products in the Americas, the Asia-Pacific, Europe, the Middle East, and Africa. It offers component products, including semiconductor laser chips, laser sub-assemblies, line subsystems, and wavelength management systems. The company also offers system products, such as optical modules, optical circuit switches, and industrial lasers, including short-pulse solid-state lasers and kilowatt-class fiber lasers. Its products and solut"
   },
   "SNDK": {
     "name": "Sandisk Corporation",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 100843307008,
-    "pe_ratio": 5.664322,
+    "market_cap": 104736358400,
+    "pe_ratio": 5.8829923,
     "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home "
   },
   "MU": {
     "name": "Micron Technology, Inc.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 890174373888,
-    "pe_ratio": 10.501272,
+    "market_cap": 909978894336,
+    "pe_ratio": 10.786896,
     "description": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power "
   },
   "TSM": {
     "name": "Taiwan Semiconductor Manufacturing Company Limited",
     "exchange": "NYQ",
     "sector": "Technology",
-    "market_cap": 1705675325440,
-    "pe_ratio": 21.693272,
+    "market_cap": 1729170112512,
+    "pe_ratio": 21.607258,
     "description": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (CMOS) logic, mixed-signal, radio frequency, embedded memory, bipolar CMOS mixed-signal, and others. T"
   },
   "TSEM": {
     "name": "Tower Semiconductor Ltd.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 15043361792,
-    "pe_ratio": 43.44918,
+    "market_cap": 15563272192,
+    "pe_ratio": 44.083603,
     "description": "Tower Semiconductor Ltd., an independent semiconductor foundry, provides technology, development, and process platforms for integrated circuits in the United States, Japan, rest of Asia, and Europe. It provides customizable process technologies, including SiGe, SiPho, mixed signal CMOS, RF CMOS, CMOS image sensors, non-imaging sensors, wafers, and integrated power management. The company also offers a design enablement platform for a design cycle, as well as transfer optimization and development"
   },
   "ONTO": {
     "name": "Onto Innovation Inc.",
     "exchange": "NYQ",
     "sector": "Technology",
-    "market_cap": 8449622016,
-    "pe_ratio": 56.626648,
+    "market_cap": 8622153728,
+    "pe_ratio": 57.782898,
     "description": "Onto Innovation Inc. engages in the design, development, manufacture, and support of process control tools that perform macro-defect inspection and metrology in the United States, Taiwan, South Korea, Japan, China, Southeast Asia, Asia, and Europe. The company offers lithography systems and process control analytical software; and automated and integrated metrology systems, silicon wafer all-surface inspection, macro defect inspection, automated defect classification and pattern analysis, yield "
   },
   "EQT": {
     "name": "EQT Corporation",
     "exchange": "NYQ",
     "sector": "Energy",
-    "market_cap": 28806551552,
-    "pe_ratio": 11.426798,
+    "market_cap": 28443734016,
+    "pe_ratio": 10.774882,
     "description": "EQT Corporation engages in the exploration, production, gathering, and transmission of hydrocarbons and natural gas. The company sells natural gas, natural gas liquids, and oil to marketers, utilities, and industrial customers located in the Appalachian Basin. It also provides marketing services and contractual pipeline capacity management services, as well as engages in risk management and hedging activities. In addition, it owns and operates propane storage and distribution terminals. The comp"
   },
   "MRVL": {
     "name": "Marvell Technology, Inc.",
     "exchange": "NMS",
     "sector": "Technology",
-    "market_cap": 139055595520,
-    "pe_ratio": 47.98447,
+    "market_cap": 143231483904,
+    "pe_ratio": 49.425465,
     "description": "Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel, Japan, Singapore, South Korea, Taiwan, Vietnam, and internationally. The company develops and scales system-on-a-chip architectures, integrating analog, mixed-signal, and digital signal processing functionality. It offers a portfolio of ethernet solutions, including spanning controll"
   },
   "WYFI": {
     "name": "WhiteFiber, Inc.",
     "exchange": "NCM",
     "sector": "Technology",
-    "market_cap": 418458816,
-    "pe_ratio": 64.50262,
+    "market_cap": 437932576,
+    "pe_ratio": 67.504364,
     "description": "WhiteFiber, Inc. provides artificial intelligence (AI) infrastructure solutions. It operates through two segments, cloud services and colocation services. The company designs, develops, and operates data centers. It also offers hosting, colocation, and cloud-based high-performance computing (HPC) graphics processing unit (GPU) services. In addition, the company provides data center infrastructure and cloud services for enterprises, research institutions, and AI and machine learning (ML) driven b"
   }
 }
