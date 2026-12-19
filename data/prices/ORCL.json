@@ -1,19 +1,11 @@
 {
   "ticker": "ORCL",
-  "current_price": 120.01,
-  "prev_close": 112.42,
-  "day_change_pct": 6.75,
+  "current_price": 120.46,
+  "prev_close": 120.01,
+  "day_change_pct": 0.37,
   "week_52_high": 250.25,
   "week_52_low": 92.27,
   "history": [
-    {
-      "date": "2026-08-12",
-      "open": 152.2469,
-      "high": 154.3192,
-      "low": 147.345,
-      "close": 152.7152,
-      "volume": 43559400
-    },
     {
       "date": "2026-08-13",
       "open": 151.42,
@@ -724,9 +716,17 @@
       "high": 121.06,
       "low": 116.49,
       "close": 120.01,
-      "volume": 46662300
+      "volume": 46983500
+    },
+    {
+      "date": "2026-12-18",
+      "open": 119.06,
+      "high": 121.47,
+      "low": 118.64,
+      "close": 120.46,
+      "volume": 44912400
     }
   ],
-  "as_of": "2026-12-18T13:05:28.463556+00:00",
+  "as_of": "2026-12-19T12:35:36.765251+00:00",
   "stale": false
 }

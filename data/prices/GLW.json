@@ -1,19 +1,11 @@
 {
   "ticker": "GLW",
-  "current_price": 111.99,
-  "prev_close": 105.59,
-  "day_change_pct": 6.06,
+  "current_price": 111.62,
+  "prev_close": 111.99,
+  "day_change_pct": -0.33,
   "week_52_high": 271.78,
   "week_52_low": 83.95,
   "history": [
-    {
-      "date": "2026-08-12",
-      "open": 168.088,
-      "high": 169.2331,
-      "low": 163.5173,
-      "close": 166.7337,
-      "volume": 10086900
-    },
     {
       "date": "2026-08-13",
       "open": 165.2998,
@@ -724,9 +716,17 @@
       "high": 112.1,
       "low": 109.51,
       "close": 111.99,
-      "volume": 8630100
+      "volume": 8659500
+    },
+    {
+      "date": "2026-12-18",
+      "open": 110.0,
+      "high": 111.94,
+      "low": 108.5,
+      "close": 111.62,
+      "volume": 8677100
     }
   ],
-  "as_of": "2026-12-18T13:05:33.604885+00:00",
+  "as_of": "2026-12-19T12:35:41.079253+00:00",
   "stale": false
 }
