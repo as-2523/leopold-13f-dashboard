@@ -1,19 +1,11 @@
 {
   "ticker": "WYFI",
-  "current_price": 10.84,
-  "prev_close": 10.4,
-  "day_change_pct": 4.23,
+  "current_price": 9.965,
+  "prev_close": 10.84,
+  "day_change_pct": -8.07,
   "week_52_high": 46.87,
   "week_52_low": 5.8,
   "history": [
-    {
-      "date": "2026-08-13",
-      "open": 29.8,
-      "high": 32.36,
-      "low": 28.0,
-      "close": 28.22,
-      "volume": 2482400
-    },
     {
       "date": "2026-08-14",
       "open": 28.0,
@@ -725,8 +717,16 @@
       "low": 10.2,
       "close": 10.84,
       "volume": 1925300
+    },
+    {
+      "date": "2026-12-21",
+      "open": 10.59,
+      "high": 10.705,
+      "low": 9.64,
+      "close": 9.965,
+      "volume": 596370
     }
   ],
-  "as_of": "2026-12-20T12:41:51.249105+00:00",
+  "as_of": "2026-12-21T15:52:44.901579+00:00",
   "stale": false
 }
