@@ -1,19 +1,11 @@
 {
   "ticker": "INTC",
-  "current_price": 59.2,
-  "prev_close": 58.8,
-  "day_change_pct": 0.68,
+  "current_price": 56.87,
+  "prev_close": 59.2,
+  "day_change_pct": -3.94,
   "week_52_high": 142.35,
   "week_52_low": 34.95,
   "history": [
-    {
-      "date": "2026-08-14",
-      "open": 104.48,
-      "high": 106.87,
-      "low": 102.05,
-      "close": 102.5,
-      "volume": 95387500
-    },
     {
       "date": "2026-08-17",
       "open": 103.55,
@@ -724,9 +716,17 @@
       "high": 59.32,
       "low": 56.35,
       "close": 59.2,
-      "volume": 76046800
+      "volume": 76375700
+    },
+    {
+      "date": "2026-12-22",
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 86968741
     }
   ],
-  "as_of": "2026-12-22T14:25:16.818266+00:00",
+  "as_of": "2026-12-23T14:06:16.168908+00:00",
   "stale": false
 }
