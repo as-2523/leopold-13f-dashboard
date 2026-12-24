@@ -1,19 +1,11 @@
 {
   "ticker": "MU",
-  "current_price": 773.915,
-  "prev_close": 800.0,
-  "day_change_pct": -3.26,
+  "current_price": 771.03,
+  "prev_close": 773.915,
+  "day_change_pct": -0.37,
   "week_52_high": 1255.0,
-  "week_52_low": 277.25,
+  "week_52_low": 278.5,
   "history": [
-    {
-      "date": "2026-08-17",
-      "open": 999.3927,
-      "high": 1035.967,
-      "low": 995.1034,
-      "close": 1011.5908,
-      "volume": 33430500
-    },
     {
       "date": "2026-08-18",
       "open": 956.9494,
@@ -720,13 +712,21 @@
     },
     {
       "date": "2026-12-22",
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "volume": 28900572
+      "open": 758.28,
+      "high": 777.4,
+      "low": 747.85,
+      "close": 773.92,
+      "volume": 29367900
+    },
+    {
+      "date": "2026-12-23",
+      "open": 760.97,
+      "high": 778.65,
+      "low": 755.5,
+      "close": 771.03,
+      "volume": 23402300
     }
   ],
-  "as_of": "2026-12-23T14:06:35.260195+00:00",
+  "as_of": "2026-12-24T14:09:34.233285+00:00",
   "stale": false
 }

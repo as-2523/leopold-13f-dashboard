@@ -1,19 +1,11 @@
 {
   "ticker": "VRT",
-  "current_price": 181.71,
-  "prev_close": 195.08,
-  "day_change_pct": -6.85,
+  "current_price": 186.97,
+  "prev_close": 181.71,
+  "day_change_pct": 2.89,
   "week_52_high": 379.935,
   "week_52_low": 158.77,
   "history": [
-    {
-      "date": "2026-08-17",
-      "open": 297.6472,
-      "high": 300.0653,
-      "low": 290.3509,
-      "close": 292.2014,
-      "volume": 3575900
-    },
     {
       "date": "2026-08-18",
       "open": 280.7804,
@@ -720,13 +712,21 @@
     },
     {
       "date": "2026-12-22",
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "volume": 5864103
+      "open": 184.64,
+      "high": 186.22,
+      "low": 179.55,
+      "close": 181.71,
+      "volume": 5889100
+    },
+    {
+      "date": "2026-12-23",
+      "open": 179.35,
+      "high": 186.97,
+      "low": 177.82,
+      "close": 186.97,
+      "volume": 3604000
     }
   ],
-  "as_of": "2026-12-23T14:06:27.339363+00:00",
+  "as_of": "2026-12-24T14:09:27.203375+00:00",
   "stale": false
 }
