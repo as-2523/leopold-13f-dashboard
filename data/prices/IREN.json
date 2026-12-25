@@ -1,19 +1,11 @@
 {
   "ticker": "IREN",
-  "current_price": 12.65,
-  "prev_close": 12.34,
-  "day_change_pct": 2.51,
+  "current_price": 13.74,
+  "prev_close": 12.65,
+  "day_change_pct": 8.62,
   "week_52_high": 70.707,
   "week_52_low": 11.07,
   "history": [
-    {
-      "date": "2026-08-18",
-      "open": 43.56,
-      "high": 45.28,
-      "low": 41.58,
-      "close": 42.0,
-      "volume": 43221900
-    },
     {
       "date": "2026-08-19",
       "open": 41.415,
@@ -724,9 +716,17 @@
       "high": 12.7,
       "low": 11.84,
       "close": 12.65,
-      "volume": 59458600
+      "volume": 59989100
+    },
+    {
+      "date": "2026-12-24",
+      "open": 12.52,
+      "high": 13.96,
+      "low": 12.42,
+      "close": 13.74,
+      "volume": 61403400
     }
   ],
-  "as_of": "2026-12-24T14:09:29.189230+00:00",
+  "as_of": "2026-12-25T14:06:44.894499+00:00",
   "stale": false
 }
