@@ -191,9 +191,9 @@
     "hold": 3,
     "sell": 1,
     "strong_buy": 7,
-    "target_mean": 1969.895,
-    "target_high": 2813.7068,
-    "target_low": 828.13104,
+    "target_mean": 1961.2708,
+    "target_high": 2804.9995,
+    "target_low": 825.56824,
     "recent_upgrades": [],
     "recent_downgrades": []
   },
@@ -286,5 +286,5 @@
     "recent_downgrades": []
   },
   "_note": "Analyst ratings from Yahoo Finance. Not investment advice.",
-  "_as_of": "2026-12-27T13:43:41.269571+00:00"
+  "_as_of": "2026-12-28T17:00:43.437532+00:00"
 }

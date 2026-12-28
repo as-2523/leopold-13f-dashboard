@@ -1,19 +1,11 @@
 {
   "ticker": "ONTO",
-  "current_price": 168.72,
-  "prev_close": 171.42,
-  "day_change_pct": -1.58,
+  "current_price": 173.22,
+  "prev_close": 168.72,
+  "day_change_pct": 2.67,
   "week_52_high": 386.46,
   "week_52_low": 155.04,
   "history": [
-    {
-      "date": "2026-08-19",
-      "open": 317.05,
-      "high": 319.46,
-      "low": 292.53,
-      "close": 299.5,
-      "volume": 1158500
-    },
     {
       "date": "2026-08-20",
       "open": 296.0,
@@ -725,8 +717,16 @@
       "low": 167.36,
       "close": 168.72,
       "volume": 203200
+    },
+    {
+      "date": "2026-12-28",
+      "open": 166.75,
+      "high": 173.98,
+      "low": 166.19,
+      "close": 173.22,
+      "volume": 208378
     }
   ],
-  "as_of": "2026-12-27T13:43:38.575886+00:00",
+  "as_of": "2026-12-28T17:00:41.021622+00:00",
   "stale": false
 }

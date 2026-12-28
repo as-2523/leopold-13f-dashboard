@@ -1,19 +1,11 @@
 {
   "ticker": "APLD",
-  "current_price": 11.76,
-  "prev_close": 11.58,
-  "day_change_pct": 1.55,
+  "current_price": 11.355,
+  "prev_close": 11.76,
+  "day_change_pct": -3.44,
   "week_52_high": 50.725,
   "week_52_low": 10.12,
   "history": [
-    {
-      "date": "2026-08-19",
-      "open": 28.31,
-      "high": 28.843,
-      "low": 26.64,
-      "close": 28.23,
-      "volume": 17720100
-    },
     {
       "date": "2026-08-20",
       "open": 28.005,
@@ -725,8 +717,16 @@
       "low": 11.41,
       "close": 11.76,
       "volume": 13680100
+    },
+    {
+      "date": "2026-12-28",
+      "open": 11.245,
+      "high": 11.75,
+      "low": 11.18,
+      "close": 11.3597,
+      "volume": 8131842
     }
   ],
-  "as_of": "2026-12-27T13:43:26.386637+00:00",
+  "as_of": "2026-12-28T17:00:30.058907+00:00",
   "stale": false
 }
