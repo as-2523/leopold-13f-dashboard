@@ -1,19 +1,11 @@
 {
   "ticker": "CRWV",
-  "current_price": 56.355,
-  "prev_close": 57.05,
-  "day_change_pct": -1.22,
+  "current_price": 58.53,
+  "prev_close": 57.79,
+  "day_change_pct": 1.28,
   "week_52_high": 138.25,
   "week_52_low": 37.4,
   "history": [
-    {
-      "date": "2026-08-20",
-      "open": 90.305,
-      "high": 93.77,
-      "low": 88.78,
-      "close": 89.76,
-      "volume": 17649000
-    },
     {
       "date": "2026-08-21",
       "open": 90.395,
@@ -721,12 +713,20 @@
     {
       "date": "2026-12-28",
       "open": 54.91,
-      "high": 57.63,
-      "low": 54.41,
-      "close": 56.355,
-      "volume": 19203685
+      "high": 57.95,
+      "low": 54.4,
+      "close": 57.79,
+      "volume": 33527200
+    },
+    {
+      "date": "2026-12-29",
+      "open": 59.075,
+      "high": 60.27,
+      "low": 58.183,
+      "close": 58.53,
+      "volume": 10431387
     }
   ],
-  "as_of": "2026-12-28T17:00:28.941949+00:00",
+  "as_of": "2026-12-29T15:15:55.240437+00:00",
   "stale": false
 }
