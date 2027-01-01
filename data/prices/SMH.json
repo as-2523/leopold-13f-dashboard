@@ -1,8 +1,8 @@
 {
   "ticker": "SMH",
-  "current_price": 432.9,
+  "current_price": 431.04,
   "prev_close": 437.14,
-  "day_change_pct": -0.97,
+  "day_change_pct": -1.4,
   "week_52_high": 671.83,
   "week_52_low": 359.86,
   "history": [
@@ -716,17 +716,17 @@
       "high": 447.84,
       "low": 433.95,
       "close": 437.14,
-      "volume": 6631600
+      "volume": 6647800
     },
     {
       "date": "2026-12-31",
-      "open": 435.23,
+      "open": 435.07,
       "high": 437.6,
-      "low": 432.43,
-      "close": 432.9,
-      "volume": 462636
+      "low": 427.43,
+      "close": 431.04,
+      "volume": 6791400
     }
   ],
-  "as_of": "2026-12-31T14:45:23.351539+00:00",
+  "as_of": "2027-01-01T15:11:41.429940+00:00",
   "stale": false
 }

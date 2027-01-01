@@ -1,8 +1,8 @@
 {
   "ticker": "AMD",
-  "current_price": 465.59,
+  "current_price": 466.37,
   "prev_close": 473.05,
-  "day_change_pct": -1.58,
+  "day_change_pct": -1.41,
   "week_52_high": 658.52,
   "week_52_low": 188.22,
   "history": [
@@ -716,17 +716,17 @@
       "high": 487.99,
       "low": 469.06,
       "close": 473.05,
-      "volume": 13001000
+      "volume": 13033900
     },
     {
       "date": "2026-12-31",
-      "open": 468.5,
-      "high": 473.74,
-      "low": 465.615,
-      "close": 465.825,
-      "volume": 1276480
+      "open": 469.51,
+      "high": 473.77,
+      "low": 459.07,
+      "close": 466.37,
+      "volume": 15765300
     }
   ],
-  "as_of": "2026-12-31T14:45:27.293376+00:00",
+  "as_of": "2027-01-01T15:11:45.120406+00:00",
   "stale": false
 }
